@@ -1,0 +1,103 @@
+:root{
+ --blue-500: hsl(215, 51%, 70%);
+--cyan-400: hsl(178, 100%, 50%);
+--blue-950: hsl(217, 54%, 11%);
+--blue-900: hsl(216, 50%, 16%);
+--blue-800: hsl(215, 32%, 27%);
+}
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@font-face{
+  font-family: outfit;
+  src: url("./Outfit-Regular.ttf");
+}
+body{
+  font-family: outfit;
+ /* background-color: var(--blue-950); var baraye adress on code range */
+ color: white;
+ background-image: linear-gradient(to left bottom, var(--blue-900), var(--blue-950));
+ height: 100vh;
+ display: flex;
+justify-content: center;
+align-items: center;
+}
+img{
+  max-width:100%;
+}
+.card{
+  width: 300px;
+  background-color:var(--blue-900) ;
+  padding:18px;
+  border-radius: 15px;
+}
+.card h3{
+  font-size: 20px;
+  font-weight: bold;
+  padding-block: 12px;
+}
+.card p{
+  color: var(--blue-500);
+  padding-bottom: 12px;
+}
+.card .card-body{
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+.card .card-body div:first-child{
+  color: var(--cyan-400);
+}
+
+card .card-body div:last-child{
+  color: var(--blue-500);
+}
+.card hr{
+border: 1px solid var(--blue-800);
+margin-block: 12px;
+}
+.card .card-footer{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.card .card-footer img{
+  width: 35px;
+}
+.card .card-footer a{
+  color: var(--blue-500);
+  text-decoration: none;
+}
+.card .card-footer span{
+  color: white;
+}
+
+.card .image{
+  position: relative;
+  border-radius: 17px;
+  overflow: hidden;  /*biron zadegi aks ro dorost mikone va ham saze taghyir mide */
+}
+.card .image{
+  position: relative;
+  border-radius: 17px;
+  overflow: hidden;
+}
+.card .bg{
+  position: absolute;
+  background-color: var(--cyan-400);
+  /* top: 0;
+  right: 0;
+  left: 0;
+  bottom: 0; */
+ inset: 0;  /* jay gozin tamam maghadir bala */
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ opacity: 0;
+ transition: 0.3s opacity;
+}
+.card .bg:hover{
+  opacity: 0.8;
+}
